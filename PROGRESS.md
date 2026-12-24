@@ -11,14 +11,14 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 - [x] Add learning roadmap
 - [x] Add contribution guidelines
 - [x] Add Git ignore rules
-- [ ] Verify local Rust toolchain
+- [x] Verify local Rust toolchain
 - [ ] Configure VS Code rust-analyzer
-- [ ] Create first local Cargo project
+- [x] Create first local Cargo project
 
 ## Stage 1 — Rust fundamentals
 
-- [ ] [Day 01 — Introduction, installation, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) (lesson available; personal completion not yet recorded)
-- [ ] Day 02 — Variables, mutability, constants, shadowing
+- [ ] [Day 01 — Introduction, installation, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) (Hello World, profile assignment and compiler-error experiments completed; final checklist still to review)
+- [ ] [Day 02 — Variables, mutability, constants, shadowing](./01-fundamentals/day-02-variables-and-mutability/README.md) (concepts and experiments completed; mini-project and final checklist not yet confirmed)
 - [ ] Day 03 — Data types
 - [ ] Day 04 — Functions
 - [ ] Day 05 — Conditions and control flow
@@ -63,6 +63,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 | Date | Milestone | Notes |
 |---|---|---|
 | 2026-12-24 | Repository foundation | Created the public learning repository and initial documentation. |
+| 2026-12-25 | Days 01–02 practice | Verified the Windows toolchain, ran Hello World and the personal learning card; experimented with compiler errors, strings, mutability, shadowing and constants. |
 
 ## Updating this file
 

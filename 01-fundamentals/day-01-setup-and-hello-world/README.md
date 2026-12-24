@@ -252,6 +252,8 @@ Run `cargo check`. Read the filename, line number and suggestion. Add the missin
 
 Compiler errors are learning feedback. Fix the first relevant error, rerun, then continue.
 
+Want to explore more? Read [Learning through mistakes](./DISCOVERIES.md) for real first-day discoveries about duplicate main functions, semicolons, macros and joining strings.
+
 ## 8. Practice, mini-project and quiz
 
 Work through [EXERCISES.md](./EXERCISES.md) without copying the solutions. It contains progressive tasks, a developer profile mini-project and a knowledge check. Compare against [SOLUTIONS.md](./SOLUTIONS.md) only after attempting them.
@@ -277,4 +279,4 @@ Do not mark the course author's personal progress tracker unless you are the aut
 - [The Rust Book — Hello, Cargo!](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html)
 - [The Cargo Book — Cargo.toml vs Cargo.lock](https://doc.rust-lang.org/cargo/guide/cargo-toml-vs-cargo-lock.html)
 
-**Next:** Day 02 — Variables, mutability, constants and shadowing (planned; not published yet). [Course index](../../README.md).
+**Next:** [Day 02 — Variables, mutability, constants and shadowing](../day-02-variables-and-mutability/README.md). [Course index](../../README.md).

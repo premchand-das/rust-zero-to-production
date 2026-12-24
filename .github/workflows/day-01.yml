@@ -1,4 +1,4 @@
-name: Day 01 Rust checks
+name: Rust lesson checks
 
 on:
   push:
@@ -8,16 +8,19 @@ permissions:
   contents: read
 
 jobs:
-  day-01:
-    name: Day 01 (${{ matrix.os }})
+  lesson:
+    name: ${{ matrix.lesson }} (${{ matrix.os }})
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
+        lesson:
+          - day-01-setup-and-hello-world
+          - day-02-variables-and-mutability
     runs-on: ${{ matrix.os }}
     defaults:
       run:
-        working-directory: 01-fundamentals/day-01-setup-and-hello-world
+        working-directory: 01-fundamentals/${{ matrix.lesson }}
     steps:
       - uses: actions/checkout@v4
       - name: Install stable Rust tools
@@ -34,3 +37,12 @@ jobs:
         run: cargo +stable run --locked
       - name: Release build
         run: cargo +stable build --locked --release
+      - name: Test Day 01 discoveries
+        if: matrix.lesson == 'day-01-setup-and-hello-world'
+        run: rustdoc +stable --edition 2024 --test DISCOVERIES.md
+      - name: Test Day 02 Markdown code examples
+        if: matrix.lesson == 'day-02-variables-and-mutability'
+        run: |
+          rustdoc +stable --edition 2024 --test README.md
+          rustdoc +stable --edition 2024 --test EXERCISES.md
+          rustdoc +stable --edition 2024 --test SOLUTIONS.md
