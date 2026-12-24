@@ -1,6 +1,6 @@
 # Learning Progress
 
-This file tracks actual progress in the Rust: Zero to Production journey.
+This file tracks the author's actual learning progress, not publication status. For available lessons see the [course index](./01-fundamentals/README.md). Readers can track their own progress in a fork or local copy.
 
 A checkbox is complete only after the lesson has been studied, practised, documented, and reviewed.
 
@@ -17,7 +17,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 
 ## Stage 1 — Rust fundamentals
 
-- [ ] Day 01 — Introduction, installation, Cargo, Hello World
+- [ ] [Day 01 — Introduction, installation, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) (lesson available; personal completion not yet recorded)
 - [ ] Day 02 — Variables, mutability, constants, shadowing
 - [ ] Day 03 — Data types
 - [ ] Day 04 — Functions
