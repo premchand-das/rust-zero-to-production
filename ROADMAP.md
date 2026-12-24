@@ -2,7 +2,7 @@
 
 A structured path from Rust fundamentals to production engineering.
 
-The day ranges are estimates, not deadlines. Understanding matters more than finishing on a particular date.
+The day ranges are estimates, not deadlines. Entries without a lesson link are planned, not yet published. Understanding matters more than finishing on a particular date.
 
 ## Stage 0 — Repository and environment
 
@@ -15,7 +15,7 @@ The day ranges are estimates, not deadlines. Understanding matters more than fin
 
 ## Stage 1 — Rust fundamentals (Days 1–7)
 
-- Day 01: Rust introduction, installation, rustc, Cargo, Hello World
+- [Day 01: Rust introduction, installation, rustc, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) — lesson available
 - Day 02: Variables, mutability, constants, shadowing
 - Day 03: Scalar and compound data types
 - Day 04: Functions, parameters, return values, expressions

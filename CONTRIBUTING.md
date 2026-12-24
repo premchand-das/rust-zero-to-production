@@ -34,7 +34,10 @@ A useful lesson should include, where relevant:
 - Use descriptive names.
 - Keep examples focused on the lesson.
 - Format Rust code with `cargo fmt`.
-- Run `cargo check` and relevant tests when a Cargo project is involved.
+- Run `cargo check` and relevant tests when a Cargo project is involved. Run commands inside the individual lesson directory, or specify its Cargo.toml with --manifest-path.
+- Explain jargon on first use, provide commands for different platforms where needed, and distinguish planned lessons from published ones.
+- Keep deliberate compile-error examples in documentation, not in the default runnable source.
+- Keep the author's personal progress separate from lesson publication. Do not mark learning tasks complete for another person.
 - Explain important compiler errors rather than hiding them.
 - Never include passwords, API keys, tokens, or other secrets.
 

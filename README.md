@@ -10,7 +10,23 @@ This repository is a learning journal and a free reference for developers who wa
 
 > Learn it. Build it. Explain it. Share it.
 
+## Start learning
+
+**New to Rust?** Begin with [Day 01 — Setup and Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md).
+
+| Material | Link |
+|---|---|
+| Available lessons | [Fundamentals index](./01-fundamentals/README.md) |
+| Day 1 practice | [Exercises](./01-fundamentals/day-01-setup-and-hello-world/EXERCISES.md) |
+| Check your work | [Suggested solutions](./01-fundamentals/day-01-setup-and-hello-world/SOLUTIONS.md) |
+| Full learning plan | [90-day roadmap](./ROADMAP.md) |
+| Author's personal learning log | [Progress tracker](./PROGRESS.md) |
+
+This course is being written in public; Day 1 is available and subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
+
 ## Table of contents
+
+- [Start learning](#start-learning)
 
 - [About](#about)
 - [Why learn Rust?](#why-learn-rust)
@@ -187,15 +203,21 @@ git clone https://github.com/premchand-das/rust-zero-to-production.git
 cd rust-zero-to-production
 ```
 
-### 5. Create a first Rust project
+### 5. Run the first course example
+
+From the cloned repository root:
 
 ```bash
-cargo new hello_rust
-cd hello_rust
+cd 01-fundamentals/day-01-setup-and-hello-world
 cargo run
+cargo test
 ```
 
-Cargo creates the project, compiles it, and runs it. We will unpack these commands in the first lessons.
+Expected program output: `Hello, world!`. The test checks the executable's output. The [Day 1 lesson](./01-fundamentals/day-01-setup-and-hello-world/README.md) also shows how to create your own practice project.
+
+Use stable Rust 1.85 or later for edition 2024. If needed, update the toolchain with `rustup update stable`. The course uses separate Cargo packages for lessons; run commands inside the appropriate lesson folder.
+
+For practice without installation, try the [Rust Playground](https://play.rust-lang.org/).
 
 ## Resources
 
@@ -214,7 +236,7 @@ Cargo creates the project, compiles it, and runs it. We will unpack these comman
 - [Learning progress](./PROGRESS.md)
 - [Full roadmap](./ROADMAP.md)
 
-**Current status:** Repository foundation and learning documentation.
+**Current status:** Day 1 lesson available; author learning progress is tracked separately.
 
 ## Contributing
 
@@ -230,4 +252,4 @@ This is a learning-in-public project. The aim is to become better at Rust by pra
 
 If this repository helps you, consider giving it a star ⭐ and sharing it with another developer.
 
-**Start:** [Day-wise lessons](./01-fundamentals/) · **Track progress:** [PROGRESS.md](./PROGRESS.md) · **Explore:** [ROADMAP.md](./ROADMAP.md)
+**Start:** [Day 01](./01-fundamentals/day-01-setup-and-hello-world/README.md) · **Track progress:** [PROGRESS.md](./PROGRESS.md) · **Explore:** [ROADMAP.md](./ROADMAP.md)
