@@ -75,7 +75,12 @@ A toolchain is a collection of tools used to build software. rustup manages it; 
 
 ## 3. Run the course example
 
-If you already cloned the repository, skip the clone command. Git is needed to clone; alternatively, download the repository ZIP and extract it.
+Git is needed to clone; alternatively, download the repository ZIP and extract it. If you already have the repository, skip these two commands and open a terminal at its root.
+
+```bash
+git clone https://github.com/premchand-das/rust-zero-to-production.git
+cd rust-zero-to-production
+```
 
 From the repository root:
 
@@ -84,18 +89,13 @@ cd 01-fundamentals/day-01-setup-and-hello-world
 cargo run
 ```
 
-To clone first:
-
-```bash
-git clone https://github.com/premchand-das/rust-zero-to-production.git
-cd rust-zero-to-production
-```
-
 The program should print this line (Cargo may also show build information):
 
 ```text
 Hello, world!
 ```
+
+You can also run `cargo test` here to check that the original example prints the expected output. Use your own separate practice project for exercises so this test continues to pass.
 
 ## 4. Create your own project
 
@@ -225,7 +225,7 @@ In a separate empty scratch folder, create a file named main.rs containing the o
 rustc main.rs
 ```
 
-On Windows run ` .\main.exe ` (without the spaces); on Linux/macOS run `./main`. This demonstrates that compiling and executing are separate actions. Cargo is the usual workflow for real projects.
+On Windows run `.\main.exe`; on Linux/macOS run `./main`. This demonstrates that compiling and executing are separate actions. Cargo is the usual workflow for real projects.
 
 ## 7. Learn from errors
 
