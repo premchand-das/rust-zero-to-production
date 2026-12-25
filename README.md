@@ -19,10 +19,11 @@ This repository is a learning journal and a free reference for developers who wa
 | Available lessons | [Fundamentals index](./01-fundamentals/README.md) |
 | Day 01 | [Lesson](./01-fundamentals/day-01-setup-and-hello-world/README.md) · [Exercises](./01-fundamentals/day-01-setup-and-hello-world/EXERCISES.md) · [Solutions](./01-fundamentals/day-01-setup-and-hello-world/SOLUTIONS.md) · [Learning through mistakes](./01-fundamentals/day-01-setup-and-hello-world/DISCOVERIES.md) |
 | Day 02 | [Lesson](./01-fundamentals/day-02-variables-and-mutability/README.md) · [Exercises](./01-fundamentals/day-02-variables-and-mutability/EXERCISES.md) · [Solutions](./01-fundamentals/day-02-variables-and-mutability/SOLUTIONS.md) |
+| Day 03 | [Lesson](./01-fundamentals/day-03-data-types/README.md) · [Exercises](./01-fundamentals/day-03-data-types/EXERCISES.md) · [Solutions](./01-fundamentals/day-03-data-types/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-03-data-types/CHEATSHEET.md) |
 | Full learning plan | [90-day roadmap](./ROADMAP.md) |
 | Author's personal learning log | [Progress tracker](./PROGRESS.md) |
 
-This course is being written in public; Days 1 and 2 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
+This course is being written in public; Days 1–3 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
 
 ## Table of contents
 
@@ -165,6 +166,7 @@ rust-zero-to-production/
 ├── 01-fundamentals/
 │   ├── day-01-setup-and-hello-world/
 │   ├── day-02-variables-and-mutability/
+│   ├── day-03-data-types/
 │   └── ...
 ├── 02-ownership-and-borrowing/
 ├── 03-intermediate-rust/
@@ -237,7 +239,7 @@ For practice without installation, try the [Rust Playground](https://play.rust-l
 - [Learning progress](./PROGRESS.md)
 - [Full roadmap](./ROADMAP.md)
 
-**Current status:** Days 1 and 2 available; author learning progress is tracked separately.
+**Current status:** Days 1–3 available; author learning progress is tracked separately.
 
 ## Contributing
 

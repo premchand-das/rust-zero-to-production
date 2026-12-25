@@ -19,7 +19,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 
 - [ ] [Day 01 — Introduction, installation, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) (Hello World, profile assignment and compiler-error experiments completed; final checklist still to review)
 - [ ] [Day 02 — Variables, mutability, constants, shadowing](./01-fundamentals/day-02-variables-and-mutability/README.md) (concepts and experiments completed; mini-project and final checklist not yet confirmed)
-- [ ] Day 03 — Data types
+- [ ] [Day 03 — Data types](./01-fundamentals/day-03-data-types/README.md) (reported completing integer experiments A–F; discussed overflow, conversions and floating-point precision; remaining practice and final assessment not yet confirmed)
 - [ ] Day 04 — Functions
 - [ ] Day 05 — Conditions and control flow
 - [ ] Day 06 — Loops and iteration
