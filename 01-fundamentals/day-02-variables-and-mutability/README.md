@@ -323,4 +323,4 @@ Follow [EXERCISES.md](./EXERCISES.md). Try all examples before reading [SOLUTION
 - [The Rust Book — Data Types](https://doc.rust-lang.org/book/ch03-02-data-types.html)
 - [Rust Reference — Constant items](https://doc.rust-lang.org/reference/items/constant-items.html)
 
-**Next:** Day 03 — Scalar and compound data types (planned; not yet published). [Course index](../README.md).
+**Next:** [Day 03 — Scalar and compound data types](../day-03-data-types/README.md). [Course index](../README.md).
