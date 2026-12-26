@@ -7,7 +7,7 @@
 | 01 | [Setup and Hello World](./day-01-setup-and-hello-world/README.md) | Available |
 | 02 | [Variables, mutability, constants, shadowing](./day-02-variables-and-mutability/README.md) | Available |
 | 03 | [Scalar and compound types, overflow and conversions](./day-03-data-types/README.md) | Available |
-| 04 | Functions and expressions | Planned |
+| 04 | [Functions, parameters, return values and expressions](./day-04-functions/README.md) | Available |
 | 05 | Conditions and control flow | Planned |
 | 06 | Loops and iteration | Planned |
 | 07 | Revision and CLI project | Planned |

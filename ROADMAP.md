@@ -18,7 +18,7 @@ The day ranges are estimates, not deadlines. Entries without a lesson link are p
 - [Day 01: Rust introduction, installation, rustc, Cargo, Hello World](./01-fundamentals/day-01-setup-and-hello-world/README.md) — lesson available
 - [Day 02: Variables, mutability, constants, shadowing](./01-fundamentals/day-02-variables-and-mutability/README.md) — lesson available
 - [Day 03: Scalar and compound data types, representation, overflow and conversions](./01-fundamentals/day-03-data-types/README.md) — lesson available
-- Day 04: Functions, parameters, return values, expressions
+- [Day 04: Functions, parameters, return values, expressions](./01-fundamentals/day-04-functions/README.md) — lesson available
 - Day 05: Conditions and control flow
 - Day 06: Loops and iteration
 - Day 07: Revision and a small command-line project
