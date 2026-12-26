@@ -7,7 +7,11 @@ fn line_total(unit_price: u32, quantity: u16) -> u64 {
 }
 
 fn subtotal(items: [(u32, u16); 3]) -> u64 {
-    let [(price_a, quantity_a), (price_b, quantity_b), (price_c, quantity_c)] = items;
+    let [
+        (price_a, quantity_a),
+        (price_b, quantity_b),
+        (price_c, quantity_c),
+    ] = items;
     line_total(price_a, quantity_a)
         + line_total(price_b, quantity_b)
         + line_total(price_c, quantity_c)
