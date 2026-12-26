@@ -847,4 +847,4 @@ The example uses fixed marks in the range 0–100. Its grade policy is computed 
 - [Rust standard library — arrays](https://doc.rust-lang.org/std/primitive.array.html)
 - [Rust standard library — TryFrom](https://doc.rust-lang.org/std/convert/trait.TryFrom.html)
 
-**Next:** Day 04 — Functions, parameters, return values and expressions (planned; not published yet). [Course index](../README.md).
+**Next:** [Day 04 — Functions, parameters, return values and expressions](../day-04-functions/README.md). [Course index](../README.md).

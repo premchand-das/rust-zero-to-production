@@ -18,6 +18,7 @@ jobs:
           - day-01-setup-and-hello-world
           - day-02-variables-and-mutability
           - day-03-data-types
+          - day-04-functions
     runs-on: ${{ matrix.os }}
     defaults:
       run:
@@ -49,6 +50,14 @@ jobs:
           rustdoc +stable --edition 2024 --test SOLUTIONS.md
       - name: Test Day 03 Markdown code examples
         if: matrix.lesson == 'day-03-data-types'
+        run: |
+          rustdoc +stable --edition 2024 --test README.md
+          rustdoc +stable --edition 2024 --test EXERCISES.md
+          rustdoc +stable --edition 2024 --test SOLUTIONS.md
+          rustdoc +stable --edition 2024 --test CHEATSHEET.md
+      - name: Test Day 04 Markdown code examples
+        if: matrix.lesson == 'day-04-functions'
+        shell: bash
         run: |
           rustdoc +stable --edition 2024 --test README.md
           rustdoc +stable --edition 2024 --test EXERCISES.md
