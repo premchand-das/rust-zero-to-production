@@ -8,10 +8,10 @@ The day ranges are estimates, not deadlines. Entries without a lesson link are p
 
 - [x] Create the public GitHub repository.
 - [x] Add project introduction and learning documentation.
-- [ ] Verify Rust and Cargo installation.
-- [ ] Configure VS Code with rust-analyzer.
-- [ ] Create and run the first Cargo project.
-- [ ] Learn the Git workflow used in this repository.
+- [x] Verify Rust and Cargo installation.
+- [x] Configure VS Code with rust-analyzer.
+- [x] Create and run the first Cargo project.
+- [x] Learn the Git workflow used in this repository.
 
 ## Stage 1 — Rust fundamentals (Days 1–7)
 
