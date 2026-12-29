@@ -898,4 +898,4 @@ Run cargo test to see the tests of business rules and program output.
 - [Rust Reference — if expressions](https://doc.rust-lang.org/reference/expressions/if-expr.html)
 - [Rust Reference — match expressions](https://doc.rust-lang.org/reference/expressions/match-expr.html)
 
-**Next:** Day 06 — Loops and iteration (planned; not yet published). [Course index](../README.md).
+**Next:** [Day 06 — Loops and iteration](../day-06-loops/README.md). [Course index](../README.md).
