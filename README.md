@@ -21,10 +21,11 @@ This repository is a learning journal and a free reference for developers who wa
 | Day 02 | [Lesson](./01-fundamentals/day-02-variables-and-mutability/README.md) · [Exercises](./01-fundamentals/day-02-variables-and-mutability/EXERCISES.md) · [Solutions](./01-fundamentals/day-02-variables-and-mutability/SOLUTIONS.md) |
 | Day 03 | [Lesson](./01-fundamentals/day-03-data-types/README.md) · [Exercises](./01-fundamentals/day-03-data-types/EXERCISES.md) · [Solutions](./01-fundamentals/day-03-data-types/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-03-data-types/CHEATSHEET.md) |
 | Day 04 | [Lesson](./01-fundamentals/day-04-functions/README.md) · [Exercises](./01-fundamentals/day-04-functions/EXERCISES.md) · [Solutions](./01-fundamentals/day-04-functions/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-04-functions/CHEATSHEET.md) |
+| Day 05 | [Lesson](./01-fundamentals/day-05-control-flow/README.md) · [Exercises](./01-fundamentals/day-05-control-flow/EXERCISES.md) · [Solutions](./01-fundamentals/day-05-control-flow/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-05-control-flow/CHEATSHEET.md) |
 | Full learning plan | [90-day roadmap](./ROADMAP.md) |
 | Author's personal learning log | [Progress tracker](./PROGRESS.md) |
 
-This course is being written in public; Days 1–4 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
+This course is being written in public; Days 1–5 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
 
 ## Table of contents
 
@@ -169,6 +170,7 @@ rust-zero-to-production/
 │   ├── day-02-variables-and-mutability/
 │   ├── day-03-data-types/
 │   ├── day-04-functions/
+│   ├── day-05-control-flow/
 │   └── ...
 ├── 02-ownership-and-borrowing/
 ├── 03-intermediate-rust/
@@ -241,7 +243,7 @@ For practice without installation, try the [Rust Playground](https://play.rust-l
 - [Learning progress](./PROGRESS.md)
 - [Full roadmap](./ROADMAP.md)
 
-**Current status:** Days 1–4 available; author learning progress is tracked separately.
+**Current status:** Days 1–5 available; author learning progress is tracked separately.
 
 ## Contributing
 
