@@ -21,7 +21,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 - [✔️] [Day 02 — Variables, mutability, constants, shadowing](./01-fundamentals/day-02-variables-and-mutability/README.md) (concepts and experiments completed; mini-project and final checklist not yet confirmed)
 - [✔️] [Day 03 — Data types](./01-fundamentals/day-03-data-types/README.md) (reported completing integer experiments A–F; discussed overflow, conversions and floating-point precision; remaining practice and final assessment not yet confirmed)
 - [✔️] [Day 04 — Functions](./01-fundamentals/day-04-functions/README.md) (lesson available; personal completion not yet confirmed)
-- [ ] Day 05 — Conditions and control flow
+- [ ] [Day 05 — Conditions and control flow](./01-fundamentals/day-05-control-flow/README.md) (lesson available; comparison, logic, branching and match experiments discussed; mini-project and final assessment pending)
 - [ ] Day 06 — Loops and iteration
 - [ ] Day 07 — Revision project
 

@@ -927,4 +927,4 @@ The example is intentionally limited to three items and fixed input types. There
 - [Rust Reference — Block expressions](https://doc.rust-lang.org/reference/expressions/block-expr.html)
 - [The Rust Book — Writing tests](https://doc.rust-lang.org/book/ch11-01-writing-tests.html)
 
-**Next:** Day 05 — Conditions and control flow (planned; not yet published). [Course index](../README.md).
+**Next:** [Day 05 — Conditions and control flow](../day-05-control-flow/README.md). [Course index](../README.md).
