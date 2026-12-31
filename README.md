@@ -24,10 +24,11 @@ This repository is a learning journal and a free reference for developers who wa
 | Day 05 | [Lesson](./01-fundamentals/day-05-control-flow/README.md) · [Exercises](./01-fundamentals/day-05-control-flow/EXERCISES.md) · [Solutions](./01-fundamentals/day-05-control-flow/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-05-control-flow/CHEATSHEET.md) |
 | Day 06 | [Lesson](./01-fundamentals/day-06-loops/README.md) · [Exercises](./01-fundamentals/day-06-loops/EXERCISES.md) · [Solutions](./01-fundamentals/day-06-loops/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-06-loops/CHEATSHEET.md) |
 | Day 07 | [Lesson](./01-fundamentals/day-07-revision-cli/README.md) · [Exercises](./01-fundamentals/day-07-revision-cli/EXERCISES.md) · [Assessment](./01-fundamentals/day-07-revision-cli/ASSESSMENT.md) · [Solutions](./01-fundamentals/day-07-revision-cli/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-07-revision-cli/CHEATSHEET.md) |
+| Day 08 | [Lesson](./02-ownership-and-borrowing/day-08-memory-basics/README.md) · [Exercises](./02-ownership-and-borrowing/day-08-memory-basics/EXERCISES.md) · [Solutions](./02-ownership-and-borrowing/day-08-memory-basics/SOLUTIONS.md) · [Quick reference](./02-ownership-and-borrowing/day-08-memory-basics/CHEATSHEET.md) |
 | Full learning plan | [90-day roadmap](./ROADMAP.md) |
 | Author's personal learning log | [Progress tracker](./PROGRESS.md) |
 
-This course is being written in public; Days 1–7 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
+This course is being written in public; Days 1–8 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
 
 ## Table of contents
 
@@ -149,7 +150,7 @@ The schedule is a guide, not a deadline. Difficult concepts may take more time.
 | Stage | Topics |
 |---|---|
 | 01. Fundamentals | Installation, Cargo, variables, types, functions, conditions, loops |
-| 02. Ownership and borrowing | Ownership, moves, references, borrowing, slices, lifetimes |
+| [02. Ownership and borrowing](./02-ownership-and-borrowing/README.md) | Ownership, moves, references, borrowing, slices, lifetimes |
 | 03. Intermediate Rust | Structs, enums, pattern matching, collections, modules, error handling |
 | 04. Advanced Rust | Generics, traits, smart pointers, concurrency, async |
 | 05. Backend development | Axum, REST APIs, databases, authentication, Redis, WebSockets |
@@ -177,6 +178,7 @@ rust-zero-to-production/
 │   ├── day-07-revision-cli/
 │   └── ...
 ├── 02-ownership-and-borrowing/
+│   └── day-08-memory-basics/
 ├── 03-intermediate-rust/
 ├── 04-advanced-rust/
 ├── 05-backend-development/
@@ -247,7 +249,7 @@ For practice without installation, try the [Rust Playground](https://play.rust-l
 - [Learning progress](./PROGRESS.md)
 - [Full roadmap](./ROADMAP.md)
 
-**Current status:** Days 1–7 available; author learning progress is tracked separately.
+**Current status:** Days 1–8 available; author learning progress is tracked separately.
 
 ## Contributing
 

@@ -768,4 +768,4 @@ Finishing the lesson publication is different from demonstrating personal master
 - [Rust standard library — BufRead](https://doc.rust-lang.org/std/io/trait.BufRead.html)
 - [Rust standard library — str::parse](https://doc.rust-lang.org/std/primitive.str.html#method.parse)
 
-**Next:** Day 08 — Stack, heap, scope and memory basics (Stage 2; planned). [Roadmap](../../ROADMAP.md).
+**Next:** [Day 08 — Stack, heap, scope and memory basics](../../02-ownership-and-borrowing/day-08-memory-basics/README.md). [Roadmap](../../ROADMAP.md).

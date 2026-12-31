@@ -22,10 +22,11 @@ jobs:
           - day-05-control-flow
           - day-06-loops
           - day-07-revision-cli
+          - day-08-memory-basics
     runs-on: ${{ matrix.os }}
     defaults:
       run:
-        working-directory: 01-fundamentals/${{ matrix.lesson }}
+        working-directory: ${{ matrix.lesson == 'day-08-memory-basics' && '02-ownership-and-borrowing' || '01-fundamentals' }}/${{ matrix.lesson }}
     steps:
       - uses: actions/checkout@v4
       - name: Install stable Rust tools
@@ -89,5 +90,13 @@ jobs:
           rustdoc +stable --edition 2024 --test README.md
           rustdoc +stable --edition 2024 --test EXERCISES.md
           rustdoc +stable --edition 2024 --test ASSESSMENT.md
+          rustdoc +stable --edition 2024 --test SOLUTIONS.md
+          rustdoc +stable --edition 2024 --test CHEATSHEET.md
+      - name: Test Day 08 Markdown code examples
+        if: matrix.lesson == 'day-08-memory-basics'
+        shell: bash
+        run: |
+          rustdoc +stable --edition 2024 --test README.md
+          rustdoc +stable --edition 2024 --test EXERCISES.md
           rustdoc +stable --edition 2024 --test SOLUTIONS.md
           rustdoc +stable --edition 2024 --test CHEATSHEET.md
