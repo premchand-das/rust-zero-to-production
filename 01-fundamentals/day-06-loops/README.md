@@ -1129,4 +1129,4 @@ Try it independently before opening [the reference implementation](./src/main.rs
 - [Rust Reference — Loop expressions](https://doc.rust-lang.org/reference/expressions/loop-expr.html)
 - [Iterator documentation](https://doc.rust-lang.org/std/iter/trait.Iterator.html)
 
-**Next:** Day 07 — Revision and a small command-line project (planned; not yet published). [Course index](../README.md).
+**Next:** [Day 07 — Revision and a small command-line project](../day-07-revision-cli/README.md). [Course index](../README.md).

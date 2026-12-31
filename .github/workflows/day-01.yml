@@ -21,6 +21,7 @@ jobs:
           - day-04-functions
           - day-05-control-flow
           - day-06-loops
+          - day-07-revision-cli
     runs-on: ${{ matrix.os }}
     defaults:
       run:
@@ -79,5 +80,14 @@ jobs:
         run: |
           rustdoc +stable --edition 2024 --test README.md
           rustdoc +stable --edition 2024 --test EXERCISES.md
+          rustdoc +stable --edition 2024 --test SOLUTIONS.md
+          rustdoc +stable --edition 2024 --test CHEATSHEET.md
+      - name: Test Day 07 Markdown code examples
+        if: matrix.lesson == 'day-07-revision-cli'
+        shell: bash
+        run: |
+          rustdoc +stable --edition 2024 --test README.md
+          rustdoc +stable --edition 2024 --test EXERCISES.md
+          rustdoc +stable --edition 2024 --test ASSESSMENT.md
           rustdoc +stable --edition 2024 --test SOLUTIONS.md
           rustdoc +stable --edition 2024 --test CHEATSHEET.md
