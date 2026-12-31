@@ -21,7 +21,7 @@ The day ranges are estimates, not deadlines. Entries without a lesson link are p
 - [Day 04: Functions, parameters, return values, expressions](./01-fundamentals/day-04-functions/README.md) — lesson available
 - [Day 05: Conditions and control flow](./01-fundamentals/day-05-control-flow/README.md) — lesson available
 - [Day 06: Loops and iteration](./01-fundamentals/day-06-loops/README.md) — lesson available
-- Day 07: Revision and a small command-line project
+- [Day 07: Revision and CLI project](./01-fundamentals/day-07-revision-cli/README.md) — lesson available; Stage 1 learning materials complete
 
 ## Stage 2 — Ownership and borrowing (Days 8–15)
 

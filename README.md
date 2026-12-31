@@ -23,10 +23,11 @@ This repository is a learning journal and a free reference for developers who wa
 | Day 04 | [Lesson](./01-fundamentals/day-04-functions/README.md) · [Exercises](./01-fundamentals/day-04-functions/EXERCISES.md) · [Solutions](./01-fundamentals/day-04-functions/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-04-functions/CHEATSHEET.md) |
 | Day 05 | [Lesson](./01-fundamentals/day-05-control-flow/README.md) · [Exercises](./01-fundamentals/day-05-control-flow/EXERCISES.md) · [Solutions](./01-fundamentals/day-05-control-flow/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-05-control-flow/CHEATSHEET.md) |
 | Day 06 | [Lesson](./01-fundamentals/day-06-loops/README.md) · [Exercises](./01-fundamentals/day-06-loops/EXERCISES.md) · [Solutions](./01-fundamentals/day-06-loops/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-06-loops/CHEATSHEET.md) |
+| Day 07 | [Lesson](./01-fundamentals/day-07-revision-cli/README.md) · [Exercises](./01-fundamentals/day-07-revision-cli/EXERCISES.md) · [Assessment](./01-fundamentals/day-07-revision-cli/ASSESSMENT.md) · [Solutions](./01-fundamentals/day-07-revision-cli/SOLUTIONS.md) · [Quick reference](./01-fundamentals/day-07-revision-cli/CHEATSHEET.md) |
 | Full learning plan | [90-day roadmap](./ROADMAP.md) |
 | Author's personal learning log | [Progress tracker](./PROGRESS.md) |
 
-This course is being written in public; Days 1–6 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
+This course is being written in public; Days 1–7 are available; subsequent lessons are planned. The 90-day schedule is flexible, not a promise that everyone will be production-ready in 90 days.
 
 ## Table of contents
 
@@ -173,6 +174,7 @@ rust-zero-to-production/
 │   ├── day-04-functions/
 │   ├── day-05-control-flow/
 │   ├── day-06-loops/
+│   ├── day-07-revision-cli/
 │   └── ...
 ├── 02-ownership-and-borrowing/
 ├── 03-intermediate-rust/
@@ -245,7 +247,7 @@ For practice without installation, try the [Rust Playground](https://play.rust-l
 - [Learning progress](./PROGRESS.md)
 - [Full roadmap](./ROADMAP.md)
 
-**Current status:** Days 1–6 available; author learning progress is tracked separately.
+**Current status:** Days 1–7 available; author learning progress is tracked separately.
 
 ## Contributing
 

@@ -23,7 +23,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 - [✔️] [Day 04 — Functions](./01-fundamentals/day-04-functions/README.md) (lesson available; personal completion not yet confirmed)
 - [ ] [Day 05 — Conditions and control flow](./01-fundamentals/day-05-control-flow/README.md) (lesson available; comparison, logic, branching and match experiments discussed; mini-project and final assessment pending)
 - [ ] [Day 06 — Loops and iteration](./01-fundamentals/day-06-loops/README.md) (lesson available; personal practice and assessment not yet confirmed)
-- [ ] Day 07 — Revision project
+- [ ] [Day 07 — Revision project and cumulative assessment](./01-fundamentals/day-07-revision-cli/README.md) (lesson available; personal project and assessment not yet confirmed)
 
 ## Stage 2 — Ownership and borrowing
 
