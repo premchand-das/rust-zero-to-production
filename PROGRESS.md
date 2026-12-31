@@ -27,7 +27,7 @@ A checkbox is complete only after the lesson has been studied, practised, docume
 
 ## Stage 2 — Ownership and borrowing
 
-- [ ] Day 08 — Stack, heap, and scope
+- [ ] [Day 08 — Stack, heap and scope](./02-ownership-and-borrowing/day-08-memory-basics/README.md) (practice and assessment pending)
 - [ ] Day 09 — Ownership
 - [ ] Day 10 — Move semantics and cloning
 - [ ] Day 11 — Borrowing and references

@@ -25,7 +25,7 @@ The day ranges are estimates, not deadlines. Entries without a lesson link are p
 
 ## Stage 2 — Ownership and borrowing (Days 8–15)
 
-- Day 08: Stack, heap, scope, and memory basics
+- [Day 08 — Stack, heap, scope and memory basics](./02-ownership-and-borrowing/day-08-memory-basics/README.md) — lesson available
 - Day 09: Ownership rules
 - Day 10: Move semantics and cloning
 - Day 11: Borrowing and references
