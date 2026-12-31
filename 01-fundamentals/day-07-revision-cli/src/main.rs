@@ -88,7 +88,10 @@ fn run(input: impl BufRead, mut output: impl Write) -> io::Result<()> {
                     "Accepted: original={original} discount={discount} net={net}"
                 )?;
             }
-            _ => writeln!(output, "Error: unknown command or wrong number of arguments")?,
+            _ => writeln!(
+                output,
+                "Error: unknown command or wrong number of arguments"
+            )?,
         }
     }
 
